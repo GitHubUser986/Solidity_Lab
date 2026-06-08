@@ -1,0 +1,139 @@
+/* ── BlockchainInfo.css ── */
+
+.bi-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+}
+
+/* ── Panel title bar ── */
+.bi-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 1.2rem;
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent2);          /* rouge comme sur le screenshot */
+  letter-spacing: 0.01em;
+}
+
+.bi-refresh-btn {
+  margin-left: auto;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  padding: 0;
+}
+.bi-refresh-btn:hover { border-color: var(--accent3); color: var(--accent3); }
+
+/* ── Live dot ── */
+.bi-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.bi-dot--live {
+  background: var(--accent3);
+  box-shadow: 0 0 6px var(--accent3);
+  animation: biPulse 2s ease-in-out infinite;
+}
+.bi-dot--pulse {
+  background: var(--muted);
+  animation: biPulse 1.2s ease-in-out infinite;
+}
+@keyframes biPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/* ── Section block ── */
+.bi-section {
+  border-bottom: 1px solid var(--border);
+}
+.bi-section:last-child { border-bottom: none; }
+
+.bi-section-title {
+  background: var(--accent);        /* bandeau violet comme le screenshot */
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.5rem 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.bi-section-body {
+  padding: 0.75rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* ── Rows ── */
+.bi-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  flex-wrap: wrap;
+}
+
+/* Pour les valeurs longues (hash, adresse) : passer en colonne */
+.bi-row--col {
+  flex-direction: column;
+  gap: 0.1rem;
+  align-items: flex-start;
+}
+
+.bi-key {
+  color: var(--text);
+  font-weight: 700;
+  white-space: nowrap;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+}
+
+.bi-val {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  word-break: break-all;
+}
+
+.bi-val--url  { color: var(--accent2); }  /* rouge-rose comme screenshot */
+.bi-val--addr { color: var(--accent2); }  /* même couleur */
+
+/* ── Skeleton ── */
+.bi-skeleton-lines {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.bi-skel {
+  height: 10px;
+  background: var(--border);
+  border-radius: 4px;
+  animation: biShimmer 1.4s ease-in-out infinite;
+}
+@keyframes biShimmer {
+  0%, 100% { opacity: 0.35; }
+  50%       { opacity: 0.8; }
+}

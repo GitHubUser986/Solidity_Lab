@@ -1,0 +1,111 @@
+/* ── TransactionDetails.css ── */
+
+.td-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+}
+
+/* ── Panel title bar ── */
+.td-panel-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 1.2rem;
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent2);
+  letter-spacing: 0.01em;
+}
+
+.td-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent3);
+  box-shadow: 0 0 6px var(--accent3);
+  animation: tdPulse 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+@keyframes tdPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+.td-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: tdSpin 0.7s linear infinite;
+  margin-left: 0.5rem;
+}
+@keyframes tdSpin { to { transform: rotate(360deg); } }
+
+/* ── Transaction block ── */
+.td-tx-block {
+  border-bottom: 1px solid var(--border);
+}
+.td-tx-block:last-child { border-bottom: none; }
+
+.td-tx-header {
+  background: var(--accent);      /* bandeau violet */
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.5rem 1.2rem;
+}
+
+.td-tx-body {
+  padding: 0.75rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+/* ── Row ── */
+.td-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+}
+
+.td-key {
+  font-family: var(--sans);
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.td-val {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.td-val--addr  { color: var(--accent2); }      /* rouge-rose */
+.td-val--ok    { color: var(--accent3); font-weight: 700; }
+.td-val--fail  { color: var(--accent2); font-weight: 700; }
+
+/* ── Copy button ── */
+.td-copy-btn {
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+  padding: 0 0.2rem;
+  transition: color 0.2s;
+  vertical-align: middle;
+}
+.td-copy-btn:hover { color: var(--accent3); }

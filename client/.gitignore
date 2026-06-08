@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# production
+dist/
+build/
+
+# truffle
+build/contracts/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+
+# system
+.DS_Store
+Thumbs.db
+
+# vscode
+.vscode/
+
+# cache
+.cache/

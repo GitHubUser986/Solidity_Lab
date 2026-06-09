@@ -23,15 +23,21 @@ function Ex3Content({ contract, web3Instance }) {
 
   const set = (k, v) => setResults(r => ({ ...r, [k]: v }));
 
-  useEffect(() => {
-    async function load() {
+useEffect(() => {
+  async function load() {
+    try {
       const accs = await web3Instance.eth.getAccounts();
       setAccounts(accs);
+      
       const msg = await contract.methods.getMessage().call();
       setMessage(msg);
+    } catch (error) {
+      console.error("Failed to load contract data:", error);
+      setMessage("Error loading initial contract state.");
     }
-    load();
-  }, [contract, web3Instance]);
+  }
+  load();
+}, [contract, web3Instance]);
 
   async function callSetMessage() {
     try {
@@ -135,8 +141,8 @@ function Ex3Content({ contract, web3Instance }) {
       </div>
 
       <div className="ex-sidebar">
-        <BlockchainInfo web3Instance={web3Instance} refreshTrigger={refreshTrigger} />
-        <TransactionDetails web3Instance={web3Instance} txHashes={txHashes} onClear={clearTx} />
+        <BlockchainInfo web3Instance={web3Instance} contract={contract} refreshTrigger={refreshTrigger} />
+        <TransactionDetails web3Instance={web3Instance} contract={contract} contractName="GestionDesChainesContract.sol" txHashes={txHashes} onClear={clearTx} />
       </div>
     </div>
   );

@@ -8273,12 +8273,12 @@
     "5777": {
       "events": {},
       "links": {},
-      "address": "0xDbDbd4b0E8Ae3f16B374E5ee115425bb62d15C04",
-      "transactionHash": "0x4fb1843d160911f52e7fa4acc5d508b61cce82afa39babd64fdc10c8a02aaa43"
+      "address": "0xC6e4C26bC452ae1fb278F712BD8dFF4Bb7Bfa3fd",
+      "transactionHash": "0x391441f54bb29024a2b0a37070e8a764d43bd7b6710649ac0ae2fd712481e2fc"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2026-06-08T21:58:48.212Z",
+  "updatedAt": "2026-06-09T01:52:49.230Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",

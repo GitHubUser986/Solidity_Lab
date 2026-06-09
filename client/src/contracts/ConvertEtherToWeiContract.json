@@ -1700,12 +1700,12 @@
     "5777": {
       "events": {},
       "links": {},
-      "address": "0xDc6BA463f0B5Cd724D5d8dF25034391F86641f32",
-      "transactionHash": "0x4fa7e11c5976f849bf80d8c235692679116dcdd5ee59d70b20b462f58b562fe9"
+      "address": "0x972953e90D7770044780DB159BD7f06357920866",
+      "transactionHash": "0x8a50da3ad89f4bd9b26c6cadaf6f69c76435ef6170d2db4e592bdc2df17e600b"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2026-06-08T21:58:48.029Z",
+  "updatedAt": "2026-06-09T01:52:49.070Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",

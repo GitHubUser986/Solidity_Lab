@@ -3977,12 +3977,12 @@
     "5777": {
       "events": {},
       "links": {},
-      "address": "0x4da98FE6bcea7F0F3CaF9D34D8E99ae2a522706B",
-      "transactionHash": "0xd29467ff88def200663abbd28a6c0af94c6890f2b4b9c4e3cdcab97e09610935"
+      "address": "0xB35D8ECFD849a4BAB1703cf9D4738073ae1Df247",
+      "transactionHash": "0xda29c6c5967a335a1ef1761b45f01f3fae04d7b805b0060558c9bbc356ccffe5"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2026-06-08T21:58:49.002Z",
+  "updatedAt": "2026-06-09T01:52:49.831Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",

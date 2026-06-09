@@ -3411,12 +3411,12 @@
     "5777": {
       "events": {},
       "links": {},
-      "address": "0x022B62841585cFdb509338E6E541A325580Bb967",
-      "transactionHash": "0xb6cf95bdcb9415eb2c2d0c1f07275ffd02803200693d750f431ddb00a04ba08c"
+      "address": "0xB7eab9DCF01A6FdB99f16C7ee3F6b88F94CC2f7d",
+      "transactionHash": "0x9cb86ac4b0cf3c899da1334a60a4201fb8f74e432a52f11d8bd8a9141b07eb8b"
     }
   },
   "schemaVersion": "3.4.16",
-  "updatedAt": "2026-06-08T21:58:49.179Z",
+  "updatedAt": "2026-06-09T01:52:49.957Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
